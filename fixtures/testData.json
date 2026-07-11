@@ -1,0 +1,43 @@
+{
+  "login": {
+    "email": "dakshitasingh2222@gmail.com",
+    "password": "Reema12345@"
+  },
+
+    "api": {
+    "baseURL": "https://community.cloud.automationanywhere.digital",
+    "domainId": "PUT_YOUR_DOMAIN_ID_HERE"
+  },
+
+  "form": {
+    "name": "AssignmentFormDemo"
+  },
+
+  "textbox1": {
+    "label": "Name",
+    "min": "3",
+    "max": "30",
+    "hint": "Enter your name",
+    "tooltip": "Enter full name",
+    "defaultValue": "Dakshita"
+  },
+
+  "textbox2": {
+    "label": "Email",
+    "min": "5",
+    "max": "50",
+    "hint": "Enter your email",
+    "tooltip": "Enter valid email",
+    "defaultValue": "abc@gmail.com"
+  },
+
+  "rules": {
+    "rule1": "Rule1",
+    "rule2": "Rule2",
+    "rule3": "Rule3"
+  },
+
+  "learningInstance": {
+    "name": "TestInvoice"
+  }
+}
